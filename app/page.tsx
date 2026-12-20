@@ -274,7 +274,7 @@ export default function Page() {
                   drop-shadow-[0_3px_6px_rgba(0,0,0,0.7)]
                 "
               >
-                2026
+                2027
               </motion.p>
             </div>
             <motion.div

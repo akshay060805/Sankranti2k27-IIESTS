@@ -4,7 +4,8 @@ import { ReceiptText } from "lucide-react";
 
 export default function FoodRegistrationCard() {
   // Replace with your actual food registration form URL
-  const googleFormUrl = "https://forms.gle/Wf1siMmj9H6Ac2698";
+  const googleFormUrl = "";
+  // const googleFormUrl = "https://forms.gle/Wf1siMmj9H6Ac2698";
 
   return (
     <Link

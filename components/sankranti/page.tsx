@@ -19,35 +19,35 @@ const TITLES = ["SANKRANTI", "సంక్రాంతి"];
 const EVENTS = [
   {
     title: "Morning Puja",
-    date: "11 Jan 2026",
+    date: "17 Jan 2027",
     time: "8:30 AM",
     venue: "Netaji Bhavan",
     icon: "🙏",
   },
   {
     title: "Cultural Dance",
-    date: "11 Jan 2026",
+    date: "17 Jan 2027",
     time: "10:00 AM",
     venue: "Netaji Bhavan",
     icon: "💃",
   },
   {
     title: "Classical Parade",
-    date: "11 Jan 2026",
+    date: "17 Jan 2027",
     time: "11:00 AM",
     venue: "Netaji Bhavan",
     icon: "𐀪𐀪",
   },
   {
     title: "DJ",
-    date: "11 Jan 2026",
+    date: "17 Jan 2027",
     time: "11:30 AM",
     venue: "Netaji Bhavan",
     icon: "🎧",
   },
   {
     title: "Sankranti Feast",
-    date: "11 Jan 2026",
+    date: "17 Jan 2027",
     time: "12:30 PM",
     venue: "Netaji Bhavan",
     icon: "🍽️",
@@ -396,7 +396,7 @@ export default function SankrantiPage() {
                       {event.icon}
                     </div>
                     <div className="px-3 py-1 bg-amber-950/30 border border-amber-900/30 rounded text-amber-500 text-xs font-bold uppercase tracking-wide">
-                      Jan 11
+                      Jan 17
                     </div>
                   </div>
 

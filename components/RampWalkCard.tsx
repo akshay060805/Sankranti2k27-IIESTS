@@ -4,7 +4,8 @@ import { UserPlus } from "lucide-react";
 
 export default function RampWalkCard() {
   // Replace with your actual ramp walk form URL
-  const googleFormUrl = "https://forms.gle/vEzP8wrzWEu2Edfa7";
+  const googleFormUrl = "";
+  // const googleFormUrl = "https://forms.gle/vEzP8wrzWEu2Edfa7";
 
   return (
     <Link 
