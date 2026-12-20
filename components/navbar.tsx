@@ -27,7 +27,7 @@ export default function Navbar() {
         "
       >
         <Link href="/" className="flex items-center gap-3" onClick={closeMenu}>
-          <Image src="/LOGO.svg" alt="Logo" width={45} height={45} priority />
+          <Image src="/LOGO.svg" alt="Logo" width={55} height={55} priority />
           <span className="text-white font-semibold text-lg">
             Sankranti-IIESTS
           </span>
